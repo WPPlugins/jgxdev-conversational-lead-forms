@@ -1,0 +1,893 @@
+# Copyright (C) 2026 jgxdev
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: JGXDev Conversational Lead Forms 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/jgxdev-conversational-lead-forms\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-22T23:10:49+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: jgxdev-conversational-lead-forms\n"
+
+#. Plugin Name of the plugin
+#: jgxdev-conversational-lead-forms.php
+#: includes/admin/class-admin.php:50
+msgid "JGXDev Conversational Lead Forms"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: jgxdev-conversational-lead-forms.php
+msgid "https://wordpress.org/plugins/jgxdev-conversational-lead-forms/"
+msgstr ""
+
+#. Description of the plugin
+#: jgxdev-conversational-lead-forms.php
+msgid "Conversational, one-question-at-a-time lead forms with email notifications, a submissions inbox and configurable webhooks. Works with shortcodes and Elementor."
+msgstr ""
+
+#. Author of the plugin
+#: jgxdev-conversational-lead-forms.php
+msgid "jgxdev"
+msgstr ""
+
+#. Author URI of the plugin
+#: jgxdev-conversational-lead-forms.php
+msgid "https://profiles.wordpress.org/jgxdev/"
+msgstr ""
+
+#: includes/admin/class-admin-actions.php:62
+#: includes/admin/class-admin-actions.php:137
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/admin/class-admin-actions.php:160
+msgid "Date (UTC)"
+msgstr ""
+
+#: includes/admin/class-admin-actions.php:160
+#: includes/admin/class-submissions-page.php:116
+msgid "Page"
+msgstr ""
+
+#: includes/admin/class-admin.php:51
+#: includes/class-form-post-type.php:44
+#: includes/elementor/class-form-widget.php:37
+msgid "Lead Forms"
+msgstr ""
+
+#: includes/admin/class-admin.php:58
+#: includes/admin/class-admin.php:223
+#: includes/admin/class-submissions-page.php:67
+msgid "Submissions"
+msgstr ""
+
+#: includes/admin/class-admin.php:59
+#: includes/admin/class-admin.php:271
+#: includes/class-form-post-type.php:33
+#: includes/class-form-post-type.php:43
+msgid "Forms"
+msgstr ""
+
+#: includes/admin/class-admin.php:60
+#: includes/class-form-post-type.php:35
+#: includes/class-form-post-type.php:36
+msgid "Add New Form"
+msgstr ""
+
+#: includes/admin/class-admin.php:61
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-admin.php:82
+msgid "Form builder"
+msgstr ""
+
+#: includes/admin/class-admin.php:83
+msgid "Embed"
+msgstr ""
+
+#: includes/admin/class-admin.php:97
+msgid "Loading builder..."
+msgstr ""
+
+#: includes/admin/class-admin.php:107
+msgid "Paste this shortcode in any page, or use the \"Lead Forms\" widget in Elementor."
+msgstr ""
+
+#: includes/admin/class-admin.php:193
+msgid "JGXDev Conversational Lead Forms settings"
+msgstr ""
+
+#: includes/admin/class-admin.php:198
+msgid "Uninstall"
+msgstr ""
+
+#: includes/admin/class-admin.php:202
+msgid "Delete all forms, submissions and settings when the plugin is deleted."
+msgstr ""
+
+#: includes/admin/class-admin.php:222
+msgid "Shortcode"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:71
+msgid "Search submissions"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:85
+msgid "Submission not found"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:86
+#: includes/admin/class-submissions-page.php:94
+msgid "Back to submissions"
+msgstr ""
+
+#. translators: %d: submission ID.
+#: includes/admin/class-submissions-page.php:93
+#, php-format
+msgid "Submission #%d"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:98
+msgid "Answers"
+msgstr ""
+
+#. translators: %d: number of attempts.
+#: includes/admin/class-submissions-page.php:109
+#, php-format
+msgid "%d attempt"
+msgid_plural "%d attempts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-submissions-page.php:114
+#: includes/admin/class-submissions-table.php:55
+#: includes/class-form-post-type.php:34
+#: includes/class-privacy.php:67
+#: includes/elementor/class-form-widget.php:91
+#: includes/elementor/class-form-widget.php:97
+msgid "Form"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:115
+#: includes/admin/class-submissions-table.php:58
+#: includes/class-privacy.php:71
+#: build/builder.js:1
+msgid "Date"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:117
+msgid "Admin email"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:118
+msgid "Client email"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:119
+#: includes/admin/class-submissions-table.php:57
+#: build/builder.js:1
+msgid "Webhook"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:122
+msgid "Details"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:129
+msgid "Last webhook response"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:133
+#: includes/admin/class-submissions-table.php:167
+msgid "Resend admin email"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:134
+#: includes/admin/class-submissions-table.php:168
+msgid "Resend webhook"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:136
+msgid "Delete submission"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:149
+msgid "Sent"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:150
+msgid "Failed"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:151
+msgid "Pending"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:152
+msgid "Off"
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:166
+msgid "Admin email sent."
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:167
+msgid "The admin email could not be sent. Check your mail configuration."
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:168
+msgid "The admin email is disabled for this form."
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:169
+msgid "Webhook delivered."
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:170
+msgid "The webhook request failed. See the submission details."
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:171
+msgid "This form has no webhook URL."
+msgstr ""
+
+#: includes/admin/class-submissions-page.php:172
+msgid "Submissions deleted."
+msgstr ""
+
+#: includes/admin/class-submissions-table.php:54
+msgid "Submission"
+msgstr ""
+
+#: includes/admin/class-submissions-table.php:56
+#: build/builder.js:1
+msgid "Emails"
+msgstr ""
+
+#: includes/admin/class-submissions-table.php:80
+#: includes/admin/class-submissions-table.php:169
+msgid "Delete"
+msgstr ""
+
+#: includes/admin/class-submissions-table.php:122
+msgid "Filter by form"
+msgstr ""
+
+#: includes/admin/class-submissions-table.php:123
+msgid "All forms"
+msgstr ""
+
+#: includes/admin/class-submissions-table.php:128
+msgid "Filter"
+msgstr ""
+
+#: includes/admin/class-submissions-table.php:133
+msgid "Export CSV"
+msgstr ""
+
+#: includes/admin/class-submissions-table.php:166
+msgid "View"
+msgstr ""
+
+#: includes/admin/class-submissions-table.php:194
+msgid "Admin"
+msgstr ""
+
+#: includes/admin/class-submissions-table.php:194
+msgid "Client"
+msgstr ""
+
+#: includes/admin/class-submissions-table.php:207
+msgid "No submissions yet."
+msgstr ""
+
+#: includes/class-form-config.php:49
+msgid "What is your name?"
+msgstr ""
+
+#: includes/class-form-config.php:51
+#: includes/class-form-config.php:71
+msgid "Type your answer here..."
+msgstr ""
+
+#: includes/class-form-config.php:59
+msgid "What is your email address?"
+msgstr ""
+
+#: includes/class-form-config.php:60
+msgid "We will use it to contact you."
+msgstr ""
+
+#: includes/class-form-config.php:69
+msgid "How can we help you?"
+msgstr ""
+
+#: includes/class-form-config.php:78
+msgid "Hi there!"
+msgstr ""
+
+#: includes/class-form-config.php:79
+msgid "It only takes a minute."
+msgstr ""
+
+#: includes/class-form-config.php:80
+msgid "Start"
+msgstr ""
+
+#: includes/class-form-config.php:82
+#: includes/class-renderer.php:133
+msgid "Submit"
+msgstr ""
+
+#. translators: Keep the {name} placeholder untranslated.
+#: includes/class-form-config.php:86
+msgid "Thank you, {name}! We have received your message."
+msgstr ""
+
+#. translators: Keep the {form_title} placeholder untranslated.
+#: includes/class-form-config.php:95
+msgid "New lead from {form_title}"
+msgstr ""
+
+#: includes/class-form-config.php:102
+msgid "We received your message"
+msgstr ""
+
+#. translators: Keep the {name} placeholder untranslated.
+#: includes/class-form-config.php:104
+msgid "Hi {name}, thanks for reaching out. This is a copy of your answers:"
+msgstr ""
+
+#: includes/class-form-post-type.php:37
+msgid "Edit Form"
+msgstr ""
+
+#: includes/class-form-post-type.php:38
+msgid "New Form"
+msgstr ""
+
+#: includes/class-form-post-type.php:39
+msgid "View Form"
+msgstr ""
+
+#: includes/class-form-post-type.php:40
+msgid "Search Forms"
+msgstr ""
+
+#: includes/class-form-post-type.php:41
+msgid "No forms found."
+msgstr ""
+
+#: includes/class-form-post-type.php:42
+msgid "No forms found in Trash."
+msgstr ""
+
+#. translators: %d: form ID.
+#: includes/class-form-post-type.php:93
+#, php-format
+msgid "Form #%d"
+msgstr ""
+
+#: includes/class-privacy.php:34
+#: includes/class-privacy.php:48
+msgid "JGXDev Conversational Lead Forms submissions"
+msgstr ""
+
+#: includes/class-privacy.php:83
+msgid "Form submissions"
+msgstr ""
+
+#: includes/class-privacy.php:118
+msgid "When you submit a form on this site, we store your answers, the page you submitted from, your browser user agent and a one-way hash of your IP address. Your answers may be emailed to the site administrators and, if configured, sent to a third-party service through a webhook."
+msgstr ""
+
+#: includes/class-renderer.php:84
+msgid "JGXDev Conversational Lead Forms: select a published form."
+msgstr ""
+
+#: includes/class-renderer.php:111
+msgid "Please enable JavaScript to fill in this form."
+msgstr ""
+
+#: includes/class-renderer.php:135
+msgid "OK"
+msgstr ""
+
+#: includes/class-renderer.php:136
+msgid "Next"
+msgstr ""
+
+#: includes/class-renderer.php:137
+msgid "Previous"
+msgstr ""
+
+#: includes/class-renderer.php:138
+msgid "press Enter ↵"
+msgstr ""
+
+#: includes/class-renderer.php:139
+msgid "Shift ↑ + Enter ↵ to make a line break"
+msgstr ""
+
+#: includes/class-renderer.php:140
+#: includes/class-submission-handler.php:139
+msgid "Please fill this in."
+msgstr ""
+
+#: includes/class-renderer.php:141
+#: includes/class-submission-handler.php:198
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/class-renderer.php:142
+#: includes/class-submission-handler.php:200
+msgid "Please enter a valid phone number."
+msgstr ""
+
+#: includes/class-renderer.php:143
+#: includes/class-submission-handler.php:202
+msgid "Please enter a number."
+msgstr ""
+
+#: includes/class-renderer.php:144
+msgid "Choose an option"
+msgstr ""
+
+#: includes/class-renderer.php:145
+msgid "Choose as many as you like"
+msgstr ""
+
+#: includes/class-renderer.php:146
+msgid "Yes"
+msgstr ""
+
+#: includes/class-renderer.php:147
+msgid "No"
+msgstr ""
+
+#: includes/class-renderer.php:148
+msgid "I accept"
+msgstr ""
+
+#: includes/class-renderer.php:149
+msgid "Sending..."
+msgstr ""
+
+#: includes/class-renderer.php:150
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-renderer.php:151
+msgid "Redirecting..."
+msgstr ""
+
+#. translators: 1: answered questions, 2: total questions.
+#: includes/class-renderer.php:153
+#, php-format
+msgid "%1$d of %2$d answered"
+msgstr ""
+
+#: includes/class-rest-controller.php:74
+msgid "Invalid request."
+msgstr ""
+
+#: includes/class-rest-controller.php:94
+msgid "Enter a valid webhook URL first."
+msgstr ""
+
+#: includes/class-submission-handler.php:42
+msgid "This form is not available."
+msgstr ""
+
+#: includes/class-submission-handler.php:83
+msgid "Your answers could not be saved. Please try again."
+msgstr ""
+
+#: includes/class-submission-handler.php:157
+msgid "Please review your answers."
+msgstr ""
+
+#: includes/class-submission-handler.php:205
+msgid "Please enter a valid date."
+msgstr ""
+
+#: includes/class-submission-handler.php:207
+msgid "Please choose an option."
+msgstr ""
+
+#: includes/class-submission-handler.php:210
+msgid "Please choose a valid option."
+msgstr ""
+
+#: includes/class-submission-handler.php:212
+msgid "Please choose valid options."
+msgstr ""
+
+#: includes/class-submission-handler.php:214
+#: includes/class-submission-handler.php:216
+msgid "This answer is too long."
+msgstr ""
+
+#: includes/class-submission-handler.php:228
+msgid "Your submission could not be accepted. Please reload the page and try again."
+msgstr ""
+
+#: includes/class-submission-handler.php:261
+msgid "Too many submissions. Please wait a few minutes and try again."
+msgstr ""
+
+#: includes/elementor/class-form-widget.php:99
+msgid "- Select a form -"
+msgstr ""
+
+#. translators: %s: link to create a form.
+#: includes/elementor/class-form-widget.php:103
+#, php-format
+msgid "Create and edit forms in %s."
+msgstr ""
+
+#: includes/elementor/class-form-widget.php:104
+msgid "Lead Forms > Forms"
+msgstr ""
+
+#: includes/elementor/class-form-widget.php:112
+#: build/builder.js:1
+msgid "Layout"
+msgstr ""
+
+#: includes/elementor/class-form-widget.php:115
+msgid "Form default"
+msgstr ""
+
+#: includes/elementor/class-form-widget.php:116
+msgid "Inline"
+msgstr ""
+
+#: includes/elementor/class-form-widget.php:117
+msgid "Full screen"
+msgstr ""
+
+#: includes/elementor/class-form-widget.php:128
+msgid "Colors and size"
+msgstr ""
+
+#: includes/elementor/class-form-widget.php:134
+#: build/builder.js:1
+msgid "Accent color"
+msgstr ""
+
+#: includes/elementor/class-form-widget.php:135
+#: build/builder.js:1
+msgid "Background color"
+msgstr ""
+
+#: includes/elementor/class-form-widget.php:136
+#: build/builder.js:1
+msgid "Text color"
+msgstr ""
+
+#: includes/elementor/class-form-widget.php:144
+msgid "Leave empty to use the form setting."
+msgstr ""
+
+#: includes/elementor/class-form-widget.php:152
+#: build/builder.js:1
+msgid "Minimum height (px)"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Short text"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Long text"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Email"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Phone"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Number"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Dropdown"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Single choice"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Multiple choice"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Yes / No"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Consent"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Type"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Option 1"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Field key"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Used in placeholders like {key}, the webhook and CSV export."
+msgstr ""
+
+#: build/builder.js:1
+msgid "Question"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Description (optional)"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Consent text"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Placeholder"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Options (one per line)"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Required"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Show a welcome screen"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Title"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Text"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Button label"
+msgstr ""
+
+#: build/builder.js:1
+msgid "(untitled question)"
+msgstr ""
+
+#: build/builder.js:1
+msgid "required"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Move up"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Move down"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Duplicate"
+msgstr ""
+
+#. translators: %d: question number.
+#: build/builder.js:1
+#, js-format
+msgid "Delete question %d"
+msgstr ""
+
+#: build/builder.js:1
+msgid "New question type"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Option 2"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Add question"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Submit button label"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Available placeholders:"
+msgstr ""
+
+#: build/builder.js:1
+msgid "When the form is submitted"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Show a message (no page reload)"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Redirect to a URL"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Message"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Basic HTML is allowed."
+msgstr ""
+
+#: build/builder.js:1
+msgid "Redirect URL"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Delay before redirecting (seconds)"
+msgstr ""
+
+#: build/builder.js:1
+msgid "- None -"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Admin notification"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Email me when a new submission arrives"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Send to"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Comma separated. Leave empty to use the site admin email."
+msgstr ""
+
+#: build/builder.js:1
+msgid "Reply-To (answer used as reply address)"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Subject"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Body"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Confirmation to the client"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Send a confirmation email to the person who filled the form"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Add an Email question first."
+msgstr ""
+
+#: build/builder.js:1
+msgid "Recipient (email question)"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Submission ID"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Form ID"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Form title"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Submitted at (ISO 8601)"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Page URL"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Send new submissions to a webhook"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Webhook URL"
+msgstr ""
+
+#: build/builder.js:1
+msgid "A JSON POST request is sent to this URL for every new submission (works with Zapier, Make, n8n, etc.)."
+msgstr ""
+
+#: build/builder.js:1
+msgid "Signing secret (optional)"
+msgstr ""
+
+#: build/builder.js:1
+msgid "When set, requests include an X-JGXLead-Signature header: sha256=HMAC of the body."
+msgstr ""
+
+#: build/builder.js:1
+msgid "Generate"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Fields to send"
+msgstr ""
+
+#: build/builder.js:1
+msgid "If none are selected, all answers and metadata are sent."
+msgstr ""
+
+#: build/builder.js:1
+msgid "Send test request"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: build/builder.js:1
+#, js-format
+msgid "Delivered (HTTP %d)."
+msgstr ""
+
+#. translators: 1: HTTP status code, 2: error message.
+#: build/builder.js:1
+#, js-format
+msgid "Failed (HTTP %1$d): %2$s"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Inline (fits its container)"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Full screen height"
+msgstr ""
+
+#: build/builder.js:1
+msgid "The form configuration could not be loaded."
+msgstr ""
+
+#: build/builder.js:1
+msgid "Questions"
+msgstr ""
+
+#: build/builder.js:1
+msgid "After submit"
+msgstr ""
+
+#: build/builder.js:1
+msgid "Appearance"
+msgstr ""

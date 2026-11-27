@@ -1,0 +1,146 @@
+.jgxlead-builder {
+	margin: -6px -12px -12px;
+
+	&__tabs .components-tab-panel__tabs {
+		border-bottom: 1px solid #dcdcde;
+		padding: 0 12px;
+	}
+
+	&__panel {
+		display: flex;
+		flex-direction: column;
+		gap: 16px;
+		padding: 16px 12px;
+	}
+
+	&__nested {
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+		margin-top: 12px;
+	}
+
+	&__row {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 12px;
+
+		&--end {
+			grid-template-columns: 1fr auto;
+			align-items: center;
+		}
+	}
+
+	&__fields {
+		display: flex;
+		flex-direction: column;
+		gap: 8px;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	&__field-header {
+		gap: 8px;
+	}
+
+	&__field-toggle {
+		display: flex;
+		flex: 1;
+		align-items: center;
+		gap: 10px;
+		min-width: 0;
+		padding: 4px 0;
+		border: 0;
+		background: none;
+		text-align: left;
+		cursor: pointer;
+	}
+
+	&__badge {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		min-width: 24px;
+		height: 24px;
+		border-radius: 4px;
+		background: var(--wp-admin-theme-color, #3858e9);
+		color: #fff;
+		font-weight: 600;
+		font-size: 12px;
+	}
+
+	&__field-title {
+		overflow: hidden;
+		font-weight: 600;
+		white-space: nowrap;
+		text-overflow: ellipsis;
+	}
+
+	&__field-meta {
+		margin-left: auto;
+		color: #646970;
+		font-size: 12px;
+		white-space: nowrap;
+	}
+
+	&__field-actions {
+		display: flex;
+	}
+
+	&__field-body {
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+	}
+
+	&__add {
+		display: flex;
+		gap: 8px;
+		align-items: center;
+	}
+
+	&__colors {
+		display: flex;
+		gap: 24px;
+
+		input[type="color"] {
+			width: 64px;
+			height: 36px;
+			padding: 2px;
+		}
+	}
+
+	&__help code {
+		margin: 0 4px 4px 0;
+		display: inline-block;
+	}
+
+	&__warning {
+		margin: 0;
+		color: #b32d2e;
+	}
+
+	&__checklist {
+		display: flex;
+		flex-direction: column;
+		gap: 6px;
+
+		legend {
+			font-weight: 600;
+		}
+	}
+
+	&__result pre {
+		max-height: 220px;
+		overflow: auto;
+		margin: 8px 0 0;
+		font-size: 12px;
+	}
+}
+
+@media (max-width: 782px) {
+	.jgxlead-builder__row {
+		grid-template-columns: 1fr;
+	}
+}

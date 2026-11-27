@@ -1,0 +1,28 @@
+{
+  "name": "jgxdev-conversational-lead-forms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Conversational lead forms for WordPress.",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "wp-scripts build builder=./src/builder/index.js frontend=./src/frontend/index.js",
+    "start": "wp-scripts start builder=./src/builder/index.js frontend=./src/frontend/index.js",
+    "lint:js": "wp-scripts lint-js src",
+    "format": "wp-scripts format src",
+    "plugin-zip": "wp-scripts plugin-zip"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.0.0",
+    "typescript": "^5.9.3"
+  },
+  "files": [
+    "jgxdev-conversational-lead-forms.php",
+    "uninstall.php",
+    "readme.txt",
+    "package.json",
+    "includes",
+    "src",
+    "build",
+    "languages"
+  ]
+}
